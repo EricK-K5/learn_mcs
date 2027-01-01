@@ -39,7 +39,10 @@ public class AuthenticatioFilter implements GlobalFilter, Ordered {
     private String apiPrefix;
 
     @NonFinal
-    private String endPointPublic[] = {"/identity/auth/.*", "/identity/users/registration"};
+    private String endPointPublic[] = {"" +
+            "/identity/auth/.*",
+            "/identity/users/registration",
+            "/notification/send-email"};
     @Override
     public Mono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain) {
 
