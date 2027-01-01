@@ -13,5 +13,5 @@ app:
   services:
     notification: https://api.brevo.com
 
-    api-key: "BREVO_API_KEY"
+    api-key: ${BREVO_API_KEY}
 
