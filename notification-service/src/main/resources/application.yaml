@@ -7,7 +7,15 @@ spring:
     name: notification-service
   data:
     mongodb:
-      uri: mongodb://root:123456@localhost:27017/notification-service?authSource=admin
+      uri: mongodb://root:123456@localhost:27018/notification-service?authSource=admin
+
+  kafka:
+    bootstrap-servers: localhost:9094
+    consumer:
+      group-id: notification-service
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
 
 app:
   services:
