@@ -26,10 +26,4 @@ public class EmailController {
                 .result(emailService.sendEmail(sendEmailRequest))
                 .build();
     }
-
-    @KafkaListener(topics = "onboard-successful")
-    public void listenOnboardSuccessful(String message) {
-        // Handle the received message
-        log.info("Received message from Kafka topic 'onboard-successful': {}", message);
-    }
 }

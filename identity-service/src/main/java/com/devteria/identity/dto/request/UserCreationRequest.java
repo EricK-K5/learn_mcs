@@ -2,6 +2,7 @@ package com.devteria.identity.dto.request;
 
 import java.time.LocalDate;
 
+import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
 import com.devteria.identity.validator.DobConstraint;
@@ -26,6 +27,8 @@ public class UserCreationRequest {
 
     @DobConstraint(min = 10, message = "INVALID_DOB")
     LocalDate dob;
+
+    String email;
 
     String city;
 }
